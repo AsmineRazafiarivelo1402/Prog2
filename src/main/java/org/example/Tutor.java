@@ -1,4 +1,4 @@
-package com.hei;
+package org.example;
 
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
